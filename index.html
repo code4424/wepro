@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wepro Corporate</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AOS CSS for animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    .client-logo {
+      filter: grayscale(100%);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    .client-logo:hover {
+      filter: grayscale(70%);
+    }
+    .client-logo.active {
+      filter: grayscale(0%);
+    }
+    .scroll-container {
+      overflow-x: auto;
+      white-space: nowrap;
+      padding: 20px 0;
+      scrollbar-width: thin;
+    }
+    .scroll-container::-webkit-scrollbar {
+      height: 6px;
+    }
+    .scroll-container::-webkit-scrollbar-track {
+      background: #f1f1f1;
+      border-radius: 10px;
+    }
+    .scroll-container::-webkit-scrollbar-thumb {
+      background: #c1c1c1;
+      border-radius: 10px;
+    }
+    .scroll-container::-webkit-scrollbar-thumb:hover {
+      background: #a8a8a8;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-900">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white shadow">
+    <div class="flex justify-between items-center px-6 md:px-8 py-4">
+      <!-- Logo -->
+      <div class="flex items-center space-x-2" data-aos="fade-right">
+        <img src="assets/Logo.jpg" alt="Wepro Logo" class="w-auto h-10">
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex space-x-6 font-medium">
+        <a href="#we" class="hover:text-blue-500" data-aos="fade-down" data-aos-delay="100">We</a>
+        <a href="#weare" class="hover:text-blue-500" data-aos="fade-down" data-aos-delay="150">We are</a>
+        <a href="#weprovide" class="hover:text-blue-500" data-aos="fade-down" data-aos-delay="200">We provide</a>
+        <a href="#wepost" class="hover:text-blue-500" data-aos="fade-down" data-aos-delay="250">We post</a>
+        <a href="#wehire" class="hover:text-blue-500" data-aos="fade-down" data-aos-delay="300">We hire</a>
+        <a href="#weareat" class="hover:text-blue-500" data-aos="fade-down" data-aos-delay="350">We are at</a>
+      </nav>
+
+      <!-- Mobile Hamburger -->
+      <button id="menu-btn" class="md:hidden focus:outline-none" data-aos="fade-left">
+        <svg class="w-8 h-8 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <nav id="mobile-menu" class="hidden md:hidden flex-col space-y-4 px-6 pb-4 font-medium bg-white shadow">
+      <a href="#we" class="block hover:text-blue-500">We</a>
+      <a href="#weare" class="block hover:text-blue-500">We are</a>
+      <a href="#weprovide" class="block hover:text-blue-500">We provide</a>
+      <a href="#wepost" class="block hover:text-blue-500">We post</a>
+      <a href="#wehire" class="block hover:text-blue-500">We hire</a>
+      <a href="#weareat" class="block hover:text-blue-500">We are at</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="we" class="bg-black text-white text-center flex flex-col items-center justify-center min-h-screen px-6">
+    <h1 class="text-5xl md:text-6xl font-bold mb-6" data-aos="fade-up" data-aos-duration="1000">One stop for all your corporate needs.</h1>
+    <p class="text-lg md:text-xl max-w-2xl mb-8" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">We maximize asset utilization, optimize costs, and raise employee satisfaction through operational excellence and risk mitigation.</p>
+    <a href="#contact" class="bg-white text-black px-8 py-3 rounded-full font-semibold hover:bg-gray-200" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">Talk to us</a>
+  </section>
+
+  <!-- We are Section -->
+  <section id="weare" class="bg-gray-900 text-white px-6 md:px-12 py-16">
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <!-- Left Content -->
+      <div data-aos="fade-right" data-aos-duration="800">
+        <h2 class="text-3xl font-bold mb-4">We are</h2>
+        <p class="mb-4">A <strong>15+ years</strong> experienced team with deep expertise in Facility Management and Projects for MNCs and corporates.</p>
+        <p class="mb-4">We support clients' operational requirements with hassle-free, cost-effective solutions—focused on asset utilization, cost saving, and measurable employee satisfaction.</p>
+        <p class="mb-4">Through operational efficiencies, cost optimization, and risk mitigation, we create memorable experiences while keeping your teams focused on the core business.</p>
+        <p class="mb-4">Our promise: <strong>Quality. On time. Cost-effective. Flexible. Every time.</strong></p>
+
+        <h3 class="text-2xl font-bold mt-8 mb-4">We professionals</h3>
+        <p class="mb-4">Our professionals provide expert solutions for facilities management, catering to occupiers and property management services for developers, covering both residential and commercial projects.</p>
+        <p class="mb-4">The team utilizes best-in-class systems and platforms to deliver market-leading services that are efficient, cost-effective, and focused on risk mitigation and performance optimization.</p>
+        <p class="mb-4">Wepro also offers consultancy services, under which key resources are deployed at the site, enabling direct collaboration with vendors. As part of its agency role, Wepro oversees the entire project delivery through to successful completion, empowering the team with best practices along the way.</p>
+        <div class="flex flex-wrap gap-6 mt-6">
+          <span class="flex items-center space-x-2" data-aos="fade-up" data-aos-delay="100"><span>⚡</span> Efficient</span>
+          <span class="flex items-center space-x-2" data-aos="fade-up" data-aos-delay="200"><span>💲</span> Cost-effective</span>
+          <span class="flex items-center space-x-2" data-aos="fade-up" data-aos-delay="300"><span>🛡️</span> Risk mitigation</span>
+        </div>
+      </div>
+
+      <!-- Right Image Placeholder -->
+      <div class="flex justify-center" data-aos="fade-left" data-aos-duration="800">
+        <img src="assets/herosection.jpg" alt="We are image" 
+             class="w-full max-w-xl md:max-w-2xl lg:max-w-3xl h-auto rounded-lg shadow-md object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="weprovide" class="px-6 md:px-12 py-16 bg-gray-100 text-center">
+    <h2 class="text-3xl font-bold mb-8" data-aos="fade-up">We provide</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+      <!-- Project Management -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="100">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 13V6a2 2 0 00-2-2h-3V2H9v2H6a2 2 0 00-2 2v7m16 0H4v7a2 2 0 002 2h12a2 2 0 002-2v-7z"/>
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Project Management</h3>
+        <p class="text-sm text-gray-600">
+          End-to-end project delivery with BOQs, PMC, design coordination, approvals, interiors, electrical, HVAC, low-voltage, AV, and fire-fighting.
+        </p>
+      </div>
+
+      <!-- FM Services -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="150">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">FM Services</h3>
+        <p class="text-sm text-gray-600">
+          Critical, essential, and support functions under tight SLAs: housekeeping, security, HVAC, fire systems, landscaping, waste, concierge, helpdesk.
+        </p>
+      </div>
+
+      <!-- Payroll & HR Services -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="200">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Payroll and HR Services</h3>
+        <p class="text-sm text-gray-600">
+          Payroll outsourcing, staffing, ESI/EPF, compliance, registrations, statutory approvals, and liaison with authorities.
+        </p>
+      </div>
+
+      <!-- IT Services -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="250">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">IT Services</h3>
+        <p class="text-sm text-gray-600">
+          Supply of hardware, networking, consumables, plus on-site engineers, AMCs, outsourcing, and repairs.
+        </p>
+      </div>
+
+      <!-- Statutory & Compliance -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="300">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Statutory & Compliance</h3>
+        <p class="text-sm text-gray-600">
+          Full support across registrations, statutory requirements, approvals/NOCs, and audits.
+        </p>
+      </div>
+
+      <!-- Corporate Real Estate -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="350">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Corporate Real Estate</h3>
+        <p class="text-sm text-gray-600">
+          Advisory for corporate and retail; legal and transaction support.
+        </p>
+      </div>
+
+      <!-- Café Services -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="400">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Café Services</h3>
+        <p class="text-sm text-gray-600">
+          Cafeteria setup and management to enhance employee experience.
+        </p>
+      </div>
+
+      <!-- Events & Goodies -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="450">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Events & Goodies</h3>
+        <p class="text-sm text-gray-600">
+          Event coordination and corporate gifting for brand and culture.
+        </p>
+      </div>
+
+      <!-- Audio Video Solutions -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="500">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Audio Video Solutions</h3>
+        <p class="text-sm text-gray-600">
+          AV design, integration and maintenance for meeting rooms and experience centers.
+        </p>
+      </div>
+
+      <!-- Consulting -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="550">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Consulting</h3>
+        <p class="text-sm text-gray-600">
+          PMC, design, architects, BOQs, approvals, and liaison for seamless execution.
+        </p>
+      </div>
+
+      <!-- Accounts & Professional Services -->
+      <div class="p-6 bg-white rounded-lg shadow hover:shadow-lg transition" data-aos="flip-up" data-aos-delay="600">
+        <div class="flex justify-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" />
+          </svg>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Accounts & Professional Services</h3>
+        <p class="text-sm text-gray-600">
+          Accounting, financial compliance, and specialized advisory support.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PRO Section -->
+  <section class="bg-gray-900 px-6 md:px-12 py-16">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <div class="bg-white rounded-lg shadow p-6 flex items-center justify-center text-center" data-aos="zoom-in" data-aos-delay="100">
+        <p class="font-semibold text-gray-900">WE PROductive</p>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow p-6 flex items-center justify-center text-center" data-aos="zoom-in" data-aos-delay="200">
+        <p class="font-semibold text-gray-900">WE PROvide</p>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow p-6 flex items-center justify-center text-center" data-aos="zoom-in" data-aos-delay="300">
+        <p class="font-semibold text-gray-900">WE PROfessionals</p>
+      </div>
+      
+      <div class="bg-white rounded-lg shadow p-6 flex items-center justify-center text-center" data-aos="zoom-in" data-aos-delay="400">
+        <p class="font-semibold text-gray-900">WE PROmise</p>
+      </div>
+    
+    </div>
+  </section>
+
+ <!-- Clients Section -->
+<section class="bg-white text-black px-6 md:px-12 py-16 text-center overflow-hidden">
+  <h2 class="text-3xl font-bold mb-10" data-aos="fade-up">We serve</h2>
+
+  <div class="scroll-container relative" data-aos="fade-up">
+    <div class="scroll-content flex space-x-10 px-4">
+      <!-- Repeat logos twice for seamless scrolling -->
+      <template id="logos">
+        <img src="assets/Sabre.png" alt="Sabre" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/cisco.png" alt="Cisco" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/netapp.png" alt="NetApp" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/North.png" alt="Northern Trust" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/boeing.png" alt="Boeing" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/publicis.png" alt="Publicis Sapient" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/americares.png" alt="Americares" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/myntra.png" alt="Myntra" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/flipkart.png" alt="Flipkart" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/cognizant.png" alt="Cognizant" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/microsoft.png" alt="Microsoft" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/wipro.png" alt="Wipro" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/honeywell.png" alt="Honeywell" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/dell.png" alt="Dell" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/cbre.png" alt="CBRE" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/jll.png" alt="JLL" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+        <img src="assets/ibm.png" alt="IBM" class="client-logo h-12 grayscale hover:grayscale-0 transition-all duration-300 cursor-pointer">
+      </template>
+    </div>
+  </div>
+</section>
+
+<style>
+/* Animation for continuous scroll */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Core styling */
+.scroll-container {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.scroll-content {
+  display: inline-flex;
+  width: max-content;
+  animation: scroll 30s linear infinite;
+}
+
+/* Pause animation on hover */
+.scroll-container:hover .scroll-content {
+  animation-play-state: paused;
+}
+
+/* Optional: hide scrollbar if content overflows */
+.scroll-container::-webkit-scrollbar {
+  display: none;
+}
+</style>
+
+
+
+
+  <!-- Contact / Address Section -->
+  <section id="weareat" class="bg-gray-100 text-center px-6 md:px-12 py-16">
+    <h2 class="text-3xl font-bold mb-6" data-aos="fade-up">We are at</h2>
+    <p class="text-gray-700 mb-2" data-aos="fade-up" data-aos-delay="100">Wepro Corporate Services</p>
+    <p class="text-gray-700 mb-2" data-aos="fade-up" data-aos-delay="150">Ground Floor, 3478, 4th H block layout</p>
+    <p class="text-gray-700 mb-2" data-aos="fade-up" data-aos-delay="200">Banashankari Stage 6th</p>
+    <p class="text-gray-700 mb-2" data-aos="fade-up" data-aos-delay="250">Bengaluru, Karnataka 560062, India</p>
+    <p class="text-gray-700 mt-4" data-aos="fade-up" data-aos-delay="300">
+      Email: <a href="mailto:info@weprocorporate.com" class="text-blue-600 hover:underline">info@weprocorporate.com</a> |
+      Phone: <a href="tel:+919740800556" class="text-blue-600 hover:underline">+91 9740800556</a>
+    </p>
+  </section>
+
+  <!-- Google Map Section -->
+  <section class="w-full h-[300px] md:h-[400px] lg:h-[450px]" data-aos="zoom-in">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3696.9645910312206!2d77.5439775!3d12.881380699999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae150dfc0c1a63%3A0x61efed658f30c209!2sWhite%20Collar%20Events!5e1!3m2!1sen!2sin!4v1758197688582!5m2!1sen!2sin" 
+      width="100%" 
+      height="100%" 
+      class="rounded-none md:rounded-lg shadow-md" 
+      style="border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-gray-300 px-6 md:px-12 py-10 grid grid-cols-1 md:grid-cols-4 gap-8">
+    <div data-aos="fade-up" data-aos-delay="100">
+      <h3 class="font-bold text-white mb-2">Wepro Corporate</h3>
+      <p>Ground Floor, 3478, 4th H block layout<br> Banashankari Stage 6th<br> Bengaluru, Karnataka 560062<br> India</p>
+    </div>
+    <div data-aos="fade-up" data-aos-delay="200">
+      <h3 class="font-bold text-white mb-2">Quick Links</h3>
+      <ul class="space-y-2">
+        <li><a href="#weare" class="hover:underline">We are</a></li>
+        <li><a href="#weprovide" class="hover:underline">We provide</a></li>
+        <li><a href="#charges" class="hover:underline">We charge</a></li>
+        <li><a href="#post" class="hover:underline">We Post</a></li>
+        <li><a href="#weareat" class="hover:underline">We are at</a></li>
+      </ul>
+    </div>
+    <div data-aos="fade-up" data-aos-delay="300">
+      <h3 class="font-bold text-white mb-2">We are at</h3>
+      <p>Email: info@weprocorporate.com<br> Phone: +91 9740800556</p>
+    </div>
+    <div data-aos="fade-up" data-aos-delay="400">
+      <h3 class="font-bold text-white mb-2">Newsletter</h3>
+      <input type="email" placeholder="Enter your email" class="w-full p-2 rounded text-black mb-2">
+      <button class="w-full bg-white text-black py-2 rounded hover:bg-gray-200">Subscribe</button>
+    </div>
+  </footer>
+
+  <div class="bg-black text-center text-gray-400 py-3 text-sm">
+    © <span id="year"></span> Wepro Corporate. All rights reserved and developed by Origin.
+  </div>
+
+  <!-- AOS JS for animations -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Initialize AOS
+    AOS.init({
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true,
+      offset: 100
+    });
+
+    // Auto year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+
+    // Close menu when a link is clicked
+    const mobileLinks = mobileMenu.querySelectorAll("a");
+    mobileLinks.forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+      });
+    });
+
+    // Client logo click functionality
+    const clientLogos = document.querySelectorAll('.client-logo');
+    clientLogos.forEach(logo => {
+      logo.addEventListener('click', () => {
+        // Remove active class from all logos
+        clientLogos.forEach(l => l.classList.remove('active'));
+        // Add active class to clicked logo
+        logo.classList.add('active');
+      });
+    });
+  </script>
+  <script>
+  // Duplicate logos for infinite loop effect
+  const container = document.querySelector('.scroll-content');
+  const logos = document.querySelector('#logos').content.cloneNode(true);
+  container.appendChild(logos);
+</script>
+
+</body>
+</html>
